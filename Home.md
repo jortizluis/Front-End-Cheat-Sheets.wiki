@@ -6,3 +6,7 @@ JavaScript Coding Style
 
 CCS Flexbox Cheat Sheet
 [Flexbox Cheat Sheet](https://yoksel.github.io/flex-cheatsheet/#display)
+
+Online Resources I find very helpful:
+[Practical Guide - Front End](https://medium.freecodecamp.org/a-practical-guide-to-learning-front-end-development-for-beginners-da6516505e41)
+[CS Flash Cards](https://github.com/jwasham/computer-science-flash-cards)
